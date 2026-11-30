@@ -1026,7 +1026,7 @@ function processSurvey(){
   // 판정 (종료 조건: 나이, 청력만. 영어성적은 종료 조건 아님)
   let reason=null;
   if(A.hearing==='Yes')reason='hearing';
-  else if(isNaN(age)||age<19||age>29)reason='age';
+  else if(isNaN(age)||age<19||age>39)reason='age';
   const eligible=(reason===null);
   let koreaMonths=null;
   if(A.l1==='English'){const d=parseFloat(A._koreaDur);koreaMonths=(d>0&&A.koreaUnit==='years')?d*12:d;}
@@ -1251,8 +1251,8 @@ async function main(){
         <p style="margin:0 0 12px;color:var(--muted)">2.1. Sample size justification: The required number of participants was calculated using G*Power 3.1.9.7. The calculation was based on testing the interaction between group and the final-sound condition in a 2 (between-subjects factor: Korean speakers, English speakers) × 6 (within-subjects factor: final-sound pair of the preceding word) mixed ANOVA (repeated measures, within-between interaction), with a medium effect size (f = 0.25), significance level α = .05, statistical power 1-β = .80, a correlation among repeated measures of .5, and a nonsphericity correction ε of 1. The minimum required total sample size was 19 (about 10 per group). A sensitivity analysis under more conservative assumptions (correlation among repeated measures = .3, ε = 0.7) required a minimum of 32. Accounting for anticipated data loss due to careless responding, dropout, and technical problems (e.g., audio playback or data-saving errors), this study sets a final target of 30 participants per group, for a total of 60 participants.</p>
         <p style="margin:6px 0 2px">2.2. 선정기준</p>
         <p style="margin:0 0 12px;color:var(--muted)">2.2. Inclusion Criteria</p>
-        <p style="margin:6px 0 2px">2.2.1. 공통 선정기준: 만 19세 이상 만 29세 이하의 청년층으로, 정상 청력을 가진 자.</p>
-        <p style="margin:0 0 12px;color:var(--muted)">2.2.1. General criteria: Adults aged 19–29 with normal hearing.</p>
+        <p style="margin:6px 0 2px">2.2.1. 공통 선정기준: 만 19세 이상 만 39세 이하의 청년층으로, 정상 청력을 가진 자.</p>
+        <p style="margin:0 0 12px;color:var(--muted)">2.2.1. General criteria: Adults aged 19–39 with normal hearing.</p>
         <p style="margin:6px 0 2px">2.2.2. 한국어 모국어 화자 선정기준(한국인 영어 학습자, 30명): 다음의 요건을 모두 충족하는 자</p>
         <p style="margin:0 0 12px;color:var(--muted)">2.2.2. Native Korean speakers (Korean learners of English, 30 participants): must meet all of the following:</p>
         <p style="margin:6px 0 2px;padding-left:1.6em">2.2.2.1. 어학 성적: 고득점 영어 공인시험 성적 미소지자 (고득점 성적 기준: TOEIC 700점 이상, TOEIC Speaking 130점 이상, OPIc IM1 이상, TOEFL iBT 76점 이상, IELTS 6.5 이상, TEPS 600점 이상, New TEPS 327점 이상, G-TELP Level 2 62점 이상 등)</p>
@@ -1261,8 +1261,8 @@ async function main(){
         <p style="margin:0 0 12px;color:var(--muted);padding-left:1.6em">2.2.2.2. Residency experience: less than 3 months of living in an English-speaking country (e.g., the U.S., Canada)</p>
         <p style="margin:6px 0 2px;padding-left:1.6em">2.2.2.3. 전공: 영어 관련 전공 외 전공자</p>
         <p style="margin:0 0 12px;color:var(--muted);padding-left:1.6em">2.2.2.3. Major: a major other than an English-related major</p>
-        <p style="margin:6px 0 2px">2.2.3. 영어 모국어 화자 선정기준(L1, 30명): 영어권 국가에서 출생하고 성장했으며, 한국어를 제2외국어로 하지 않는 만 19세~29세의 영어 모국어 화자.</p>
-        <p style="margin:0 0 12px;color:var(--muted)">2.2.3. Native English speakers (L1, 30 participants): Born and raised in an English-speaking country, aged 19–29, for whom Korean is not a second language.</p>
+        <p style="margin:6px 0 2px">2.2.3. 영어 모국어 화자 선정기준(L1, 30명): 영어권 국가에서 출생하고 성장했으며, 한국어를 제2외국어로 하지 않는 만 19세~39세의 영어 모국어 화자.</p>
+        <p style="margin:0 0 12px;color:var(--muted)">2.2.3. Native English speakers (L1, 30 participants): Born and raised in an English-speaking country, aged 19–39, for whom Korean is not a second language.</p>
         <p style="margin:6px 0 2px">2.2.4. 제외기준(공통): 청각 장애, 언어 장애, 신경과적 질환 또는 인지적 장애가 있는 자. 시력 교정 후에도 화면의 문자를 읽기 어려운 자.</p>
         <p style="margin:0 0 12px;color:var(--muted)">2.2.4. Exclusion criteria (both groups): Hearing impairment, speech/language disorder, neurological or cognitive impairment. Difficulty reading on-screen text even with corrective lenses.</p>
         <p style="margin-top:18px"><b>3. 연구 참여 기간, 방법 및 절차(동의취득방법, 중재, 자료수집방법 등 포함) / Study Duration, Procedures, and Methods (including consent procedure, data collection, etc.)</b></p>
